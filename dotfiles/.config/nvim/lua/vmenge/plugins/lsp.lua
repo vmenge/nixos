@@ -6,6 +6,7 @@ return {
       "c",
       "clojure",
       "csharp",
+      "endo",
       "fsharp",
       "golang",
       "helm",

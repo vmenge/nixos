@@ -1,14 +1,21 @@
 cdx() {
-    local git_dir common_dir encoded_path
+    local git_dir common_dir git_permissions
     local -a permissions
 
     if git_dir=$(git rev-parse --absolute-git-dir 2>/dev/null); then
         common_dir=$(git rev-parse --path-format=absolute --git-common-dir) || return
 
-        for git_dir in "$git_dir" "$common_dir"; do
-            encoded_path=$(jq -cn --arg path "$git_dir" '$path') || return
-            permissions+=(-c "permissions.cdx.filesystem.${encoded_path}=\"write\"")
-        done
+        git_permissions=$(jq -nr --arg dir "$git_dir" --arg common "$common_dir" '
+            [$dir, $common] | unique
+            | map((@json) + " = \"write\"")
+            | "{" + join(", ") + "}"
+        ') || return
+
+        permissions+=(
+            -c 'default_permissions="cdx-git"'
+            -c 'permissions.cdx-git.extends="cdx"'
+            -c "permissions.cdx-git.filesystem=$git_permissions"
+        )
     else
         printf '%s\n' 'cdx: Git discovery failed; starting without additional Git metadata access.' >&2
     fi

@@ -57,9 +57,9 @@ vim.g.markdown_recommended_style = 0
 
 vim.g.editorconfig = true
 
--- Associate F# file extensions with fsharp filetype
 vim.filetype.add({
   extension = {
+    endo = "endo",
     fs = "fsharp",
     fsi = "fsharp",
     fsx = "fsharp",
