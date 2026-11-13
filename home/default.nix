@@ -93,8 +93,13 @@ in
 
     ".codex/config.toml".source = sl ".codex/config.toml";
     ".codex/config.toml".force = true;
-    ".codex/cdx.config.toml".source = sl "codex/cdx.config.toml";
     ".codex/AGENTS.md".source = sl ".agents/AGENTS.md";
+    ".codex/AGENTS.md".force = true;
+
+    ".codex-tfh/config.toml".source = sl ".codex/config.toml";
+    ".codex-tfh/config.toml".force = true;
+    ".codex-tfh/AGENTS.md".source = sl ".agents/AGENTS.md";
+    ".codex-tfh/AGENTS.md".force = true;
 
     ".pi/agent/settings.json".source = sl ".pi/agent/settings.json";
 
