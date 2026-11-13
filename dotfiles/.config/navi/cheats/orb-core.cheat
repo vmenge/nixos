@@ -1,0 +1,7 @@
+% orb-core, work, diamond
+
+# build orb-core for diamond (stage, tensorrt, no production pcp export)
+./nix/cross_diamond.sh ./nix/release.sh --bin orb-core --no-default-features --features diamond,stage,tensorrt,not-prod-pcp-export
+
+# run orb-core in dev mode
+sudo systemctl stop worldcoin-core && DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/worldcoin_bus_socket SEEKTHERMAL_ROOT=/usr/persistent ORB_ID=$(/usr/local/bin/orb-id) RUST_BACKTRACE=full /usr/local/bin/orb-core -o
