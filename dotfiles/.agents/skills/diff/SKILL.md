@@ -28,7 +28,8 @@ Show the complete proposed patch for the requested work in the conversation. Gro
 
 - Start with a short statement of the intended outcome.
 - Show the full unified patch in fenced `diff` blocks, using project-relative paths rather than temporary-directory paths.
-- Include all changed hunks and the complete content of added or deleted text files. Do not substitute placeholders, ellipses, summaries, or instructions such as "repeat elsewhere" for required edits. Unchanged lines may be omitted using normal unified-diff hunks.
+- Omit lockfile contents from the preview unless the user specifically requests them. List each affected lockfile path and briefly summarize its proposed changes. State when the displayed patch excludes those changes. This is an exception to the full-patch requirements.
+- For text files included in the preview, include all changed hunks and the complete content of added or deleted files. Do not substitute placeholders, ellipses, summaries, or instructions such as "repeat elsewhere" for required edits. Unchanged lines may be omitted using normal unified-diff hunks.
 - Explicitly list binary assets or other changes that cannot be represented usefully as text diffs, including their paths and exact proposed operations. State any limits on reproducing those changes from the chat preview.
 - If the complete patch exceeds the response limit, split it into numbered parts and clearly state what remains. Never label a partial preview complete or silently truncate it.
 - Finish with concise verification results and any unresolved decisions or meaningful risks. Distinguish an untested proposal from a verified patch, and state that project files were not changed.

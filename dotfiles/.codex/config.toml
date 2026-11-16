@@ -1,4 +1,4 @@
-model = "gpt-6-astra"
+model = "gpt-6.1-sol"
 model_reasoning_effort = "medium"
 personality = "pragmatic"
 [projects."/home/vmenge/dev/tfh/orb-software"]
@@ -142,6 +142,9 @@ trust_level = "trusted"
 [projects."/home/vmenge/dev/tfh/orb-relay-messages"]
 trust_level = "trusted"
 
+[projects."/home/vmenge/dev/tfh/orb-engine"]
+trust_level = "trusted"
+
 [features]
 multi_agent = true
 
@@ -173,7 +176,7 @@ bearer_token_env_var = "GITHUB_PAT"
 
 [tui]
 session_picker_view = "dense"
-status_line = ["model-with-reasoning", "current-dir", "git-branch", "context-used", "used-tokens"]
+status_line = ["model-with-reasoning", "current-dir", "git-branch", "context-used", "used-tokens", "five-hour-limit", "weekly-limit"]
 status_line_use_colors = true
 screen_reader_detection_done = true
 
@@ -220,6 +223,9 @@ trusted_hash = "sha256:5aa5ec474e0bb546f207794993b37fdf7507e54a64e09216be164c5b7
 
 [hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:subagent_start:0:0"]
 trusted_hash = "sha256:5b2c1dfa8c7ecc5e8881c8e69479f65d46ed727e0bc5b8e7b4553cee9e5c3daf"
+
+[hooks.state."/home/vmenge/.codex-tfh/hooks.json:stop:0:0"]
+trusted_hash = "sha256:3bf7bef7376f6b7596dad119f684e86f480221491c4bbddbeaaec932a6fb3ee5"
 
 [marketplaces.ponytail]
 last_updated = "2026-09-08T07:57:26Z"

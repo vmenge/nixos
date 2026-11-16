@@ -17,3 +17,9 @@
 	side-by-side = true
 [merge]
 	conflictStyle = zdiff3
+[credential "https://github.com"]
+	helper = 
+	helper = !/nix/store/zf8q69vrdflm3v09wi0ngsgbmj2q1gid-gh-2.102.0/bin/.gh-wrapped auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/nix/store/zf8q69vrdflm3v09wi0ngsgbmj2q1gid-gh-2.102.0/bin/.gh-wrapped auth git-credential
