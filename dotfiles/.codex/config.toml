@@ -1,4 +1,4 @@
-model = "gpt-6.1-sol"
+model = "gpt-6-astra"
 model_reasoning_effort = "medium"
 personality = "pragmatic"
 [projects."/home/vmenge/dev/tfh/orb-software"]
@@ -143,6 +143,15 @@ trust_level = "trusted"
 trust_level = "trusted"
 
 [projects."/home/vmenge/dev/tfh/orb-engine"]
+trust_level = "trusted"
+
+[projects."/home/vmenge/dev/tfh/orb-mini-android"]
+trust_level = "trusted"
+
+[projects."/home/vmenge"]
+trust_level = "trusted"
+
+[projects."/home/vmenge/dev/tfh/orb-pro-software"]
 trust_level = "trusted"
 
 [features]

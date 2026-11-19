@@ -49,8 +49,8 @@ alias nxu="sudo nix flake update && sudo nixos-rebuild switch"
 alias nxg="sudo nix-collect-garbage -d && nix-collect-garbage -d"
 # plasma manager stuff
 alias rc2nix="nix run github:nix-community/plasma-manager"
-alias x="$HOME/nixos/xtask/target/debug/x"
-alias ws="$HOME/nixos/xtask/target/debug/x ws"
+# alias x="$HOME/nixos/xtask/target/debug/x"
+# alias ws="$HOME/nixos/xtask/target/debug/x ws"
 alias sucata="/home/vmenge/dev/sucata/target/debug/sucata"
 alias sucatad="/home/vmenge/dev/sucata/target/debug/sucatad"
 

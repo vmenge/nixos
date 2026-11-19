@@ -5,6 +5,7 @@ vim.g.maplocalleader = "\\"
 local opt = vim.opt
 
 opt.autowrite = true -- Enable auto write
+opt.exrc = true
 opt.clipboard = "unnamedplus" -- Sync with system clipboard
 opt.completeopt = "menu,menuone,noselect"
 opt.conceallevel = 2 -- Hide * markup for bold and italic
