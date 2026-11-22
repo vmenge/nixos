@@ -38,11 +38,11 @@
     },
     "herdr-nixpkgs": {
       "locked": {
-        "lastModified": 1794396715,
-        "narHash": "sha256-2lmgtvPoeqFyz2Qz60m23z//w//IhLuM5EdFxCwJyYU=",
+        "lastModified": 1795375615,
+        "narHash": "sha256-KgPHTPLWFW0E+6ZrldtKtTUxy2JuC/ye3bTkX3eGGSo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "b0d1d56555af94cbf88c61d6b1e32863078d67d8",
+        "rev": "0982d289a03d7a9a318a0625e3c55a5f16bd1998",
         "type": "github"
       },
       "original": {
@@ -59,11 +59,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792668857,
-        "narHash": "sha256-chUrnAqBhBLvXBUsLFxFYBIl8c0GWp06wdjmAMS8l+U=",
+        "lastModified": 1795366757,
+        "narHash": "sha256-Tp4Kh4R7ID1f2mMCDlb2PiFQ/DZZsnXB2u2juWN+TT4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "cb7de2c7e589afe7531d4832c71ad4df144624ea",
+        "rev": "3b8140d21fa0a70b1b38c2ed29853dfe686234a6",
         "type": "github"
       },
       "original": {
@@ -80,11 +80,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792665883,
-        "narHash": "sha256-8mBJs1By8sIk8IqT494MEEUjAScRzJSujNm1RusXJ1k=",
+        "lastModified": 1795326651,
+        "narHash": "sha256-Pf0DeTP/uSf05+tkmxi95r7owLfB92evtOVmJGGHmgM=",
         "owner": "Jovian-Experiments",
         "repo": "Jovian-NixOS",
-        "rev": "9eabd87f2b6451a5d304fe69d638fabc5ff48cd1",
+        "rev": "1069ce1dcac046b565cae5c0b2e5c5596a15c709",
         "type": "github"
       },
       "original": {
@@ -117,11 +117,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792502884,
-        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
@@ -162,11 +162,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789462223,
-        "narHash": "sha256-sANaRcSX0cPVmVxVXSyN4H1CVttDC3z6CYQmmBF9hkE=",
+        "lastModified": 1793682632,
+        "narHash": "sha256-xMwEWxknVRe7YcA2rKK9Fg0m+uxDOq7qLRTBO4UUfwU=",
         "owner": "DeevsDeevs",
         "repo": "pup-cli-nix",
-        "rev": "c9ac40784ddbe0febea0679f5a6601e63ded0707",
+        "rev": "9c892b77a7f229041caeb1db48aaf03630059df9",
         "type": "github"
       },
       "original": {
@@ -224,11 +224,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792033921,
-        "narHash": "sha256-59ukG6rpDD2anFbNouCCVMeg8LW6OZOMsrLWwMnsjZM=",
+        "lastModified": 1795372995,
+        "narHash": "sha256-yuNmGqy2JpBdklBwy/0FvA8UsbNb7L5v80CSfY8ycao=",
         "owner": "peteonrails",
         "repo": "voxtype",
-        "rev": "dc499ad47444ba6ea80d8750aa3581c23120821c",
+        "rev": "84394ef6a40c9cca48a518e93b221b7c40203bd0",
         "type": "github"
       },
       "original": {
