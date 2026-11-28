@@ -31,5 +31,9 @@
       "env": {}
     }
   },
-  "effortLevel": "high"
+  "effortLevel": "high",
+  "statusLine": {
+    "type": "command",
+    "command": "in=$(cat); cd \"$(echo \"$in\" | jq -r .workspace.current_dir)\" && echo \"$(STARSHIP_SHELL= starship prompt | grep -m1 .) $(echo \"$in\" | jq -r '[(.rate_limits.five_hour.used_percentage // empty | \"5h \\(floor)%\"), (.rate_limits.seven_day.used_percentage // empty | \"7d \\(floor)%\")] | join(\" \")')\""
+  }
 }
