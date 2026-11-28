@@ -11,6 +11,12 @@
     user = "vmenge";
   };
 
+  # Prevent Gamescope from connecting to a previous desktop session.
+  systemd.user.services.gamescope-session.serviceConfig.UnsetEnvironment = [
+    "DISPLAY"
+    "WAYLAND_DISPLAY"
+  ];
+
   # This is a normal NVIDIA laptop, not a Steam Deck.
   jovian.steamos.useSteamOSConfig = false;
 
