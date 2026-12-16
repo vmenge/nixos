@@ -15,14 +15,42 @@
       "/home/vmenge/.agents"
     ]
   },
-  "model": "opus[1m]",
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "in=$(cat); cd \"$(echo \"$in\" | jq -r .workspace.current_dir)\" && { sp=$(STARSHIP_SHELL= starship prompt | grep -m1 .); extra=$(echo \"$in\" | jq -r '[(.model.display_name // empty), (.context_window.used_percentage // empty | \"ctx \\(floor)%\"), (.rate_limits.five_hour.used_percentage // empty | \"5h \\(floor)%\"), (.rate_limits.seven_day.used_percentage // empty | \"7d \\(floor)%\")] | join(\" \")'); echo \"$sp $extra\"; }"
+  },
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true,
     "lua-lsp@claude-plugins-official": true,
-    "superpowers@claude-plugins-official": false
+    "superpowers@claude-plugins-official": false,
+    "ponytail@ponytail": true,
+    "typescript-lsp@claude-plugins-official": true
   },
-  "voiceEnabled": true,
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "effortLevel": "high",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": 400000
+    }
+  },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": true,
+        "sendNames": true
+      }
+    }
+  },
   "skipDangerousModePermissionPrompt": true,
+  "voiceEnabled": true,
   "mcpServers": {
     "fff": {
       "type": "stdio",
@@ -30,10 +58,5 @@
       "args": [],
       "env": {}
     }
-  },
-  "effortLevel": "high",
-  "statusLine": {
-    "type": "command",
-    "command": "in=$(cat); cd \"$(echo \"$in\" | jq -r .workspace.current_dir)\" && echo \"$(STARSHIP_SHELL= starship prompt | grep -m1 .) $(echo \"$in\" | jq -r '[(.rate_limits.five_hour.used_percentage // empty | \"5h \\(floor)%\"), (.rate_limits.seven_day.used_percentage // empty | \"7d \\(floor)%\")] | join(\" \")')\""
   }
 }
