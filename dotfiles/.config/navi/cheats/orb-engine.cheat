@@ -2,3 +2,6 @@
 
 # update orb-engine dev
 x o u -h && x o stop-daemon && x o kill-system-server && adb shell 'rm /data/vendor/orb-engine/recordings/* || true' && x o start-daemon
+
+# orb engine logs
+adb logcat -T 1 -s orbengine | rg --line-buffered -v 'oe_daemon::secure:|oe_daemon: failed to initialize Secure module:'

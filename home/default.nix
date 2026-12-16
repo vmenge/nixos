@@ -1,7 +1,25 @@
-{ pkgs, config, ... }:
+{ pkgs, config, lib, ... }:
 let
-  p = path: /. + "${config.home.homeDirectory}/nixos/dotfiles/${path}";
+  dotfile = path: "${config.home.homeDirectory}/nixos/dotfiles/${path}";
+  p = path: /. + dotfile path;
   sl = path: config.lib.file.mkOutOfStoreSymlink (p path);
+
+  # ~/<path> → ~/nixos/dotfiles/<path>, without the /nix/store hop.
+  # For apps that save by writing a temp file next to the link (e.g. Claude Code).
+  directLinks = [
+    ".claude/settings.json"
+  ];
+
+  linkDirect = path: ''
+    target="${dotfile path}"
+    link="$HOME/${path}"
+    if [ -e "$link" ] && [ ! -L "$link" ]; then
+      echo "directLinks: $link is a real file, not replacing it" >&2
+    elif [ "$(readlink "$link")" != "$target" ]; then
+      run mkdir -p "$(dirname "$link")"
+      run ln -sfn "$target" "$link"
+    fi
+  '';
 in
 {
   imports = [
@@ -85,8 +103,6 @@ in
 
     ".claude/skills".source = sl ".agents/skills";
     ".claude/skills".recursive = true;
-    ".claude/settings.json".source = sl ".claude/settings.json";
-    ".claude/settings.json".force = true;
 
     ".config/AGENTS.md".source = sl ".agents/AGENTS.md";
     ".config/CLAUDE.md".source = sl ".agents/AGENTS.md";
@@ -104,6 +120,10 @@ in
     ".pi/agent/settings.json".source = sl ".pi/agent/settings.json";
 
   };
+
+  home.activation.directLinks = lib.hm.dag.entryAfter [ "linkGeneration" ] (
+    lib.concatMapStrings linkDirect directLinks
+  );
 
   home.pointerCursor = {
     enable = true;

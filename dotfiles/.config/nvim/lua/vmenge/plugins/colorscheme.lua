@@ -49,7 +49,7 @@ return {
         },
       })
 
-      -- vim.cmd.colorscheme("ayu-dark")
+      vim.cmd.colorscheme("ayu-dark")
     end,
   },
   {
@@ -152,7 +152,7 @@ return {
         transparent_mode = true,
       })
 
-      vim.cmd.colorscheme("gruvbox")
+      -- vim.cmd.colorscheme("gruvbox")
     end,
   },
   {
