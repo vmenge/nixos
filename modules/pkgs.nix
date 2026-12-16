@@ -257,8 +257,8 @@
     stella # Atari 2600 VCS emulator
     vrrtest
     mangohud
-    lsfg-vk
-    lsfg-vk-ui
+    # lsfg-vk
+    # lsfg-vk-ui
     xwiimote
     vulkan-loader
 
