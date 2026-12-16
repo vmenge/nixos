@@ -1,11 +1,11 @@
 { lib, stdenvNoCC, fetchurl }:
 
 let
-  version = "0.6.5-nightly.7afef14";
+  version = "0.11.0";
   release = {
     x86_64-linux = {
       target = "x86_64-unknown-linux-musl";
-      hash = "sha256-4HgcZZSLVOQLwp4LA9M1nWWS0BMsK4T+tvzvCy07Hio=";
+      hash = "sha256-0ehnH0DInERaqhcooh7AS3S+Ll+ZCRSFyuq8yX+ZrOs=";
     };
   }.${stdenvNoCC.hostPlatform.system} or (throw ''
     Unsupported system for fff-mcp: ${stdenvNoCC.hostPlatform.system}
@@ -16,7 +16,7 @@ stdenvNoCC.mkDerivation rec {
   inherit version;
 
   src = fetchurl {
-    url = "https://github.com/dmtrKovalenko/fff.nvim/releases/download/${version}/${pname}-${release.target}";
+    url = "https://github.com/dmtrKovalenko/fff/releases/download/v${version}/${pname}-${release.target}";
     hash = release.hash;
   };
 
