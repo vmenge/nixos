@@ -1,6 +1,10 @@
 # claude
 **/.claude/settings.local.json
 
+# agent skill sync
+/dotfiles/.agents/skills/.trash/
+/dotfiles/.agents/skills/synced/
+
 # rust
 **/target
 
