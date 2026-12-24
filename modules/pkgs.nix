@@ -27,7 +27,20 @@
     "flakes"
   ];
 
-  programs.nix-ld.enable = true;
+  programs.nix-ld = {
+    enable = true;
+
+    libraries = with pkgs; [
+      gtk3
+      gdk-pixbuf
+      cairo
+      glib
+      dbus
+      webkitgtk_4_1
+      libsoup_3
+    ];
+  };
+
   services.fwupd.enable = true;
 
   programs.zsh.enable = true;
