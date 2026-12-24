@@ -348,6 +348,7 @@
     television
     teleport
     obsidian
+    cabextract
   ];
 
   fonts.packages = with pkgs; [
